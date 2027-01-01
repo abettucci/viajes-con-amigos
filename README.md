@@ -11,6 +11,8 @@ Una "agencia de viajes" para juntadas: el grupo elige qué tipo de viaje quiere,
 
 ## Web
 
+En producción: https://viajes-con-amigos.vercel.app. Vercel publica la carpeta `web/` con cada cambio en `main`.
+
 Es estática, sin build. Para probarla: `python -m http.server -d web`. Pruebas: `node --test tests/logic.test.mjs` (Node 22 o superior).
 
 Los viajes se guardan en el navegador de cada uno. El link para compartir lleva el viaje completo adentro (nombres incluidos) y no pasa por ningún servidor.
