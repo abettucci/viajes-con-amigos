@@ -1,4 +1,30 @@
-# Accommodation Scraper
+# Viajes con amigos
+
+Una "agencia de viajes" para juntadas: el grupo elige qué tipo de viaje quiere, ve destinos sugeridos, arma el presupuesto según cuántos van y guarda alojamientos.
+
+| Parte | Qué hace |
+|---|---|
+| `web/index.html` | Planificador: amigos (confirmado, posible, no va), gustos, destinos sugeridos, presupuesto, itinerario, mochila, promos, link para compartir y PDF |
+| `web/alojamientos.html` | Mapa con filtros; "Agregar al viaje" lo suma al planificador |
+| `web/data/` | Destinos, promos y alojamientos por ciudad |
+| `src/scraper/`, `streamlit/`, `aws/` | Buscador de alojamientos con Google Places API (CLI, app Streamlit y bot de Telegram) |
+
+## Web
+
+Es estática, sin build. Para probarla: `python -m http.server -d web`. Pruebas: `node --test tests/logic.test.mjs` (Node 22 o superior).
+
+Los viajes se guardan en el navegador de cada uno. El link para compartir lleva el viaje completo adentro (nombres incluidos) y no pasa por ningún servidor.
+
+**Sumar una ciudad al mapa** (necesita `GOOGLE_PLACES_API_KEY`):
+
+```bash
+poetry run scraper search "cabañas" --location "Villa La Angostura" --radius 10 -o angostura.csv
+python scripts/csv_to_web.py angostura.csv villa-la-angostura "Villa La Angostura"
+```
+
+Después, poner `"city": "villa-la-angostura"` en el destino que corresponda de `web/data/destinos.json`. Cada costo de ese archivo es para 7 días y se cobra por `persona`, `par`, `auto` o `grupo`; `per` lo ajusta por `dia` o `noche`.
+
+# Buscador de alojamientos (CLI)
 
 CLI para buscar hoteles, hostels y alojamientos usando la Google Places API. Exporta los resultados a CSV con informacion de precios, ubicacion, reviews y links.
 

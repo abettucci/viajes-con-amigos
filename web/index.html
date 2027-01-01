@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Viajes con amigos</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="planner.css">
+</head>
+<body>
+<header>
+  <nav><b>Viajes con amigos</b><a href="alojamientos.html">Alojamientos</a></nav>
+  <p class="soft" id="rates">Cargando cotizaciones…</p>
+  <div class="bar">
+    <label>Viaje<select id="trips"></select></label>
+    <button type="button" id="new">Nuevo</button>
+    <button type="button" id="remove">Borrar</button>
+    <button type="button" id="share" class="main">Copiar link para el grupo</button>
+    <button type="button" id="pdf">Guardar como PDF</button>
+  </div>
+  <p id="msg" role="status"></p>
+</header>
+<main>
+  <section>
+    <h1><input id="name" aria-label="Nombre del viaje" maxlength="60"></h1>
+    <div class="grid">
+      <div>
+        <h3>Quiénes van</h3>
+        <ul id="people"></ul>
+        <form id="addPerson"><input id="personName" maxlength="40" placeholder="Nombre" aria-label="Nombre de la persona" required><button>Agregar</button></form>
+      </div>
+      <div>
+        <h3>Qué tipo de viaje</h3>
+        <div id="tags" class="chips"></div>
+        <div class="row">
+          <label>Mes<select id="month"></select></label>
+          <label>Días<input type="number" id="days" min="2" max="15"></label>
+          <label>Tope por persona ($)<input type="number" id="max" min="0" step="50000" placeholder="sin tope"></label>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section><h2>Destinos para este grupo</h2><div id="dests" class="cards"></div></section>
+  <section id="budget"></section>
+  <section id="plan"></section>
+  <section id="stays"></section>
+  <section id="weather"></section>
+  <section id="pack"></section>
+  <section id="promos"></section>
+</main>
+<script type="module" src="planner.js"></script>
+</body>
+</html>

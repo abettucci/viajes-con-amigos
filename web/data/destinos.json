@@ -1,0 +1,554 @@
+[
+ {
+  "id": "bariloche-lagos",
+  "name": "Bariloche y La Angostura: lagos",
+  "country": "AR",
+  "why": "Playas de lago, cascadas y caminatas cortas",
+  "tags": [
+   "lagos",
+   "playa",
+   "trekking",
+   "relax"
+  ],
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -40.76,
+  "lon": -71.65,
+  "source": "Relevamiento propio de tarifas publicadas; nafta, comida, equipaje y equipo son estimaciones",
+  "updated": "19/12/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos y equipaje",
+    "min": 240000,
+    "max": 350000,
+    "unit": "persona"
+   },
+   {
+    "id": "auto",
+    "name": "Auto",
+    "min": 580000,
+    "max": 810000,
+    "unit": "auto",
+    "per": "dia"
+   },
+   {
+    "id": "nafta",
+    "name": "Nafta y estacionamiento",
+    "min": 120000,
+    "max": 180000,
+    "unit": "auto",
+    "per": "dia"
+   },
+   {
+    "id": "alojamiento",
+    "name": "Alojamiento",
+    "min": 690000,
+    "max": 1140000,
+    "unit": "par",
+    "per": "noche"
+   },
+   {
+    "id": "excursiones",
+    "name": "Excursiones y parque",
+    "min": 362500,
+    "max": 397500,
+    "unit": "persona"
+   },
+   {
+    "id": "comida",
+    "name": "Comida",
+    "min": 210000,
+    "max": 420000,
+    "unit": "persona",
+    "per": "dia"
+   }
+  ],
+  "days": [
+   "Llegada, retirar el auto e ir a La Angostura (unos 80 km). Atardecer en Bahía Manzano.",
+   "Bosque de Arrayanes: ida en lancha y vuelta caminando (12 km). Tarde de playa.",
+   "Ruta de los Siete Lagos, con playa en Lago Espejo. Cascada Inacayal.",
+   "Mirador Belvedere o Cajón Negro a la mañana. Bajar a Bariloche.",
+   "Puerto Blest y Cascada de los Cántaros en lancha, todo el día.",
+   "Circuito Chico, Cerro Llao Llao y playa en Lago Moreno o Gutiérrez.",
+   "Comodín por mal clima, o playa, y vuelo."
+  ],
+  "short": [
+   4,
+   7
+  ],
+  "todo": [
+   "Registro de trekking: gratis, obligatorio, dentro de las 48 h previas"
+  ],
+  "links": [
+   [
+    "Registro de trekking",
+    "https://nahuelhuapi.gov.ar/registros-trekking-escalada-esqui-travesia/"
+   ],
+   [
+    "Lancha a Arrayanes",
+    "https://www.angosturalacustre.com/product-page/bosque-de-arrayanes"
+   ],
+   [
+    "Puerto Blest",
+    "https://www.navegacionbariloche.com/"
+   ],
+   [
+    "Entradas al parque",
+    "https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/tarifas"
+   ]
+  ]
+ },
+ {
+  "id": "bariloche-montana",
+  "name": "Bariloche: montaña y refugio",
+  "country": "AR",
+  "why": "Noche en el Refugio Frey, rafting y Tronador",
+  "tags": [
+   "montaña",
+   "trekking",
+   "aventura"
+  ],
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -41.13,
+  "lon": -71.31,
+  "source": "Relevamiento propio de tarifas publicadas; nafta, comida, equipaje y equipo son estimaciones",
+  "updated": "19/12/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos y equipaje",
+    "min": 240000,
+    "max": 350000,
+    "unit": "persona"
+   },
+   {
+    "id": "auto",
+    "name": "Auto",
+    "min": 580000,
+    "max": 810000,
+    "unit": "auto",
+    "per": "dia"
+   },
+   {
+    "id": "nafta",
+    "name": "Nafta y estacionamiento",
+    "min": 100000,
+    "max": 150000,
+    "unit": "auto",
+    "per": "dia"
+   },
+   {
+    "id": "alojamiento",
+    "name": "Alojamiento",
+    "min": 410000,
+    "max": 660000,
+    "unit": "par",
+    "per": "noche"
+   },
+   {
+    "id": "refugio",
+    "name": "Refugio Frey, media pensión",
+    "min": 152000,
+    "max": 152000,
+    "unit": "persona"
+   },
+   {
+    "id": "excursiones",
+    "name": "Rafting, aerosilla y parque",
+    "min": 232500,
+    "max": 307500,
+    "unit": "persona"
+   },
+   {
+    "id": "comida",
+    "name": "Comida",
+    "min": 175000,
+    "max": 350000,
+    "unit": "persona",
+    "per": "dia"
+   },
+   {
+    "id": "equipo",
+    "name": "Alquiler de equipo",
+    "min": 50000,
+    "max": 100000,
+    "unit": "persona"
+   }
+  ],
+  "days": [
+   "Llegada. Cerro Campanario para entrar en clima.",
+   "Cerro Llao Llao, armar mochilas y mirar el pronóstico.",
+   "Subida al Refugio Frey desde Villa Catedral (unas 4 h). Noche en el refugio.",
+   "Laguna Schmoll si dan las piernas, y bajada.",
+   "Rafting en el río Manso hasta la frontera.",
+   "Cerro Tronador, Ventisquero Negro y Cascada de los Alerces.",
+   "Comodín o playa en Lago Gutiérrez, y vuelo."
+  ],
+  "short": [
+   2,
+   7
+  ],
+  "todo": [
+   "Registro de trekking: gratis, obligatorio, dentro de las 48 h previas",
+   "Reservar el refugio (seña del 50%) y llevar efectivo"
+  ],
+  "links": [
+   [
+    "Refugio Frey",
+    "https://refugiofreybariloche.com"
+   ],
+   [
+    "Registro de trekking",
+    "https://nahuelhuapi.gov.ar/registros-trekking-escalada-esqui-travesia/"
+   ],
+   [
+    "Rafting",
+    "https://adventurecenter.com.ar/en/"
+   ],
+   [
+    "Precios de refugios",
+    "https://www.argentinatrekking.com.ar/en/refugios/bariloche"
+   ]
+  ]
+ },
+ {
+  "id": "itamambuca",
+  "name": "Itamambuca, Brasil",
+  "country": "BR",
+  "why": "Surf, playas con selva y un día en Paraty",
+  "tags": [
+   "playa",
+   "surf",
+   "aventura",
+   "cultura"
+  ],
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "lat": -23.4,
+  "lon": -45.01,
+  "city": "itamambuca",
+  "source": "Relevamiento propio de tarifas publicadas; nafta, comida, equipaje y equipo son estimaciones. Vuelos con tarifas de febrero",
+  "updated": "20/12/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos a San Pablo",
+    "min": 500000,
+    "max": 600000,
+    "unit": "persona"
+   },
+   {
+    "id": "auto",
+    "name": "Auto",
+    "min": 660,
+    "max": 1200,
+    "unit": "auto",
+    "per": "dia",
+    "cur": "BRL"
+   },
+   {
+    "id": "nafta",
+    "name": "Nafta y peajes",
+    "min": 300,
+    "max": 450,
+    "unit": "auto",
+    "cur": "BRL"
+   },
+   {
+    "id": "alojamiento",
+    "name": "Pousada",
+    "min": 1800,
+    "max": 3300,
+    "unit": "par",
+    "per": "noche",
+    "cur": "BRL"
+   },
+   {
+    "id": "surf",
+    "name": "Surf: clases y tablas",
+    "min": 550,
+    "max": 795,
+    "unit": "persona",
+    "cur": "BRL"
+   },
+   {
+    "id": "comida",
+    "name": "Comida",
+    "min": 875,
+    "max": 1575,
+    "unit": "persona",
+    "per": "dia",
+    "cur": "BRL"
+   },
+   {
+    "id": "excursiones",
+    "name": "Barco y Paraty",
+    "min": 150,
+    "max": 300,
+    "unit": "persona",
+    "cur": "BRL"
+   },
+   {
+    "id": "seguro",
+    "name": "Seguro de viaje",
+    "min": 30000,
+    "max": 60000,
+    "unit": "persona"
+   }
+  ],
+  "days": [
+   "Llegada a Guarulhos, retirar el auto y bajar a Itamambuca (4 a 5 h).",
+   "Primera clase de surf. Tarde en la boca del río.",
+   "Surf a la mañana. Praia do Félix y Prumirim, con su cascada.",
+   "Surf a la mañana. Praia Vermelha do Norte.",
+   "Excursión en barco a una isla (Prumirim o Anchieta).",
+   "Día en Paraty, a unos 75 km.",
+   "Última sesión si el horario da, y vuelta a San Pablo con margen."
+  ],
+  "short": [
+   5,
+   6
+  ],
+  "todo": [
+   "DNI físico (último ejemplar) o pasaporte; el DNI del celular no sirve"
+  ],
+  "links": [
+   [
+    "Clases de surf",
+    "https://www.auladesurfubatuba.com.br/"
+   ],
+   [
+    "Pronóstico de olas",
+    "https://www.surf-forecast.com/breaks/Itamambuca"
+   ],
+   [
+    "Bus desde Guarulhos",
+    "https://www.clickbus.com.br/onibus/guarulhos-aeroporto-sp/ubatuba-sp"
+   ]
+  ]
+ },
+ {
+  "id": "chapadmalal",
+  "name": "Chapadmalal",
+  "country": "AR",
+  "why": "Casas cerca del mar, surf y asado",
+  "tags": [
+   "playa",
+   "surf",
+   "relax"
+  ],
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -38.19,
+  "lon": -57.68,
+  "city": "chapadmalal",
+  "partial": true,
+  "source": "Todavía sin precios relevados",
+  "updated": "20/12/2026",
+  "costs": [],
+  "days": [],
+  "links": []
+ },
+ {
+  "id": "florianopolis",
+  "name": "Florianópolis y Praia do Rosa",
+  "country": "BR",
+  "why": "Muchas playas, surf y salidas",
+  "tags": [
+   "playa",
+   "surf",
+   "noche"
+  ],
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -27.6,
+  "lon": -48.5,
+  "partial": true,
+  "source": "Solo vuelo: tarifas \"desde\" de Promociones Aéreas",
+  "sourceUrl": "https://promociones-aereas.com.ar/2026/08/estas-son-las-mejores-tarifas-para-volar-a-brasil-en-este-verano-gol-latam-jetsmart-rt-p.html",
+  "updated": "31/08/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos",
+    "min": 237,
+    "max": 276,
+    "unit": "persona",
+    "cur": "USD"
+   }
+  ],
+  "days": [],
+  "links": []
+ },
+ {
+  "id": "rio",
+  "name": "Río, Búzios y Arraial",
+  "country": "BR",
+  "why": "Ciudad, noche y aguas claras",
+  "tags": [
+   "playa",
+   "noche",
+   "cultura"
+  ],
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "lat": -22.9,
+  "lon": -43.2,
+  "partial": true,
+  "source": "Solo vuelo: tarifas \"desde\" de Promociones Aéreas",
+  "sourceUrl": "https://promociones-aereas.com.ar/2026/08/estas-son-las-mejores-tarifas-para-volar-a-brasil-en-este-verano-gol-latam-jetsmart-rt-p.html",
+  "updated": "31/08/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos",
+    "min": 331,
+    "max": 392,
+    "unit": "persona",
+    "cur": "USD"
+   }
+  ],
+  "days": [],
+  "links": []
+ },
+ {
+  "id": "porto-de-galinhas",
+  "name": "Porto de Galinhas",
+  "country": "BR",
+  "why": "Piletas naturales y descanso",
+  "tags": [
+   "playa",
+   "relax"
+  ],
+  "months": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -8.5,
+  "lon": -35,
+  "partial": true,
+  "source": "Solo vuelo: tarifas \"desde\" de Promociones Aéreas",
+  "sourceUrl": "https://promociones-aereas.com.ar/2026/08/estas-son-las-mejores-tarifas-para-volar-a-brasil-en-este-verano-gol-latam-jetsmart-rt-p.html",
+  "updated": "31/08/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos",
+    "min": 407,
+    "max": 511,
+    "unit": "persona",
+    "cur": "USD"
+   }
+  ],
+  "days": [],
+  "links": []
+ },
+ {
+  "id": "pipa",
+  "name": "Pipa",
+  "country": "BR",
+  "why": "Acantilados, surf suave y noche",
+  "tags": [
+   "playa",
+   "surf",
+   "noche",
+   "relax"
+  ],
+  "months": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -6.23,
+  "lon": -35.05,
+  "partial": true,
+  "source": "Solo vuelo: tarifas \"desde\" de Promociones Aéreas",
+  "sourceUrl": "https://promociones-aereas.com.ar/2026/08/estas-son-las-mejores-tarifas-para-volar-a-brasil-en-este-verano-gol-latam-jetsmart-rt-p.html",
+  "updated": "31/08/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos",
+    "min": 450,
+    "max": 558,
+    "unit": "persona",
+    "cur": "USD"
+   }
+  ],
+  "days": [],
+  "links": []
+ },
+ {
+  "id": "maceio",
+  "name": "Maceió y Maragogi",
+  "country": "BR",
+  "why": "Mar calmo y muy claro",
+  "tags": [
+   "playa",
+   "relax"
+  ],
+  "months": [
+   9,
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "lat": -9.65,
+  "lon": -35.7,
+  "partial": true,
+  "source": "Solo vuelo: tarifas \"desde\" de Promociones Aéreas",
+  "sourceUrl": "https://promociones-aereas.com.ar/2026/08/estas-son-las-mejores-tarifas-para-volar-a-brasil-en-este-verano-gol-latam-jetsmart-rt-p.html",
+  "updated": "31/08/2026",
+  "costs": [
+   {
+    "id": "vuelos",
+    "name": "Vuelos",
+    "min": 488,
+    "max": 559,
+    "unit": "persona",
+    "cur": "USD"
+   }
+  ],
+  "days": [],
+  "links": []
+ }
+]
