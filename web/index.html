@@ -5,50 +5,79 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Viajes con amigos</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="planner.css">
 </head>
 <body>
-<header>
-  <nav><b>Viajes con amigos</b><a href="alojamientos.html">Alojamientos</a></nav>
-  <p class="soft" id="rates">Cargando cotizaciones…</p>
-  <div class="bar">
-    <label>Viaje<select id="trips"></select></label>
-    <button type="button" id="new">Nuevo</button>
-    <button type="button" id="remove">Borrar</button>
-    <button type="button" id="share" class="main">Copiar link para el grupo</button>
-    <button type="button" id="pdf">Guardar como PDF</button>
+<div class="topbar">
+  <nav>
+    <a class="logo" href="#inicio">Viajes con amigos</a>
+    <a class="navlink" href="#destinos">Destinos</a>
+    <a class="navlink" href="alojamientos.html">Mapa de alojamientos</a>
+    <span class="spacer"></span>
+    <select id="trips" aria-label="Elegir viaje"></select>
+    <button type="button" class="dark" id="share"></button>
+  </nav>
+</div>
+
+<header class="hero" id="inicio">
+  <div class="hero-photo" id="heroPhoto"></div>
+  <div class="hero-in">
+    <h1>¿A dónde nos vamos?</h1>
+    <p>Elijan destino, fechas y quiénes van. El viaje se arma con ustedes.</p>
+    <div class="search" id="search">
+      <div class="field wide">
+        <label class="seg" for="destInput"><span class="seg-i" data-icon="lugar"></span><span><small>Destino</small>
+          <input id="destInput" type="text" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="destList" placeholder="Escribí una ciudad o playa"></span></label>
+        <div class="pop" id="pop-dest" hidden><ul id="destList" role="listbox" aria-label="Destinos"></ul></div>
+      </div>
+      <div class="field">
+        <button type="button" class="seg" data-pop="dates" aria-expanded="false"><span class="seg-i" data-icon="fecha"></span><span><small>Fechas</small><b id="datesText"></b></span></button>
+        <div class="pop cal" id="pop-dates" hidden></div>
+      </div>
+      <div class="field">
+        <button type="button" class="seg" data-pop="people" aria-expanded="false"><span class="seg-i" data-icon="grupo"></span><span><small>Quiénes van</small><b id="peopleText"></b></span></button>
+        <div class="pop right" id="pop-people" hidden></div>
+      </div>
+      <button type="button" class="cta" id="go">Ver el viaje</button>
+    </div>
   </div>
-  <p id="msg" role="status"></p>
+  <a class="credit" id="heroCredit" target="_blank" rel="noopener"></a>
 </header>
+
 <main>
-  <section>
-    <h1><input id="name" aria-label="Nombre del viaje" maxlength="60"></h1>
-    <div class="grid">
+  <section class="trip" id="viaje">
+    <div class="trip-head">
       <div>
-        <h3>Quiénes van</h3>
-        <ul id="people"></ul>
-        <form id="addPerson"><input id="personName" maxlength="40" placeholder="Nombre" aria-label="Nombre de la persona" required><button>Agregar</button></form>
+        <input id="name" class="trip-name" maxlength="60" aria-label="Nombre del viaje">
+        <p id="summary"></p>
+        <div id="avatars" class="avatars"></div>
       </div>
-      <div>
-        <h3>Qué tipo de viaje</h3>
-        <div id="tags" class="chips"></div>
-        <div class="row">
-          <label>Mes<select id="month"></select></label>
-          <label>Días<input type="number" id="days" min="2" max="15"></label>
-          <label>Tope por persona ($)<input type="number" id="max" min="0" step="50000" placeholder="sin tope"></label>
-        </div>
-      </div>
+      <div class="trip-price" id="tripPrice"></div>
+    </div>
+    <div class="tiles" id="tiles" role="tablist" aria-label="Partes del viaje"></div>
+    <div id="panels"></div>
+    <div class="trip-foot">
+      <button type="button" id="pdf"></button>
+      <button type="button" id="new"></button>
+      <button type="button" class="quiet" id="remove">Borrar este viaje</button>
+      <span class="soft" id="rates"></span>
     </div>
   </section>
-  <section><h2>Destinos para este grupo</h2><div id="dests" class="cards"></div></section>
-  <section id="budget"></section>
-  <section id="plan"></section>
-  <section id="stays"></section>
-  <section id="weather"></section>
-  <section id="pack"></section>
-  <section id="promos"></section>
+
+  <section class="ideas" id="destinos">
+    <h2>Ideas para este grupo</h2>
+    <p class="soft">Toquen lo que tienen ganas de hacer y ordenamos los destinos.</p>
+    <div class="filters">
+      <div id="tags" class="chips"></div>
+      <label class="cap">Tope por persona <input type="number" id="max" min="0" step="50000" placeholder="Sin tope"></label>
+    </div>
+    <div id="dests" class="dests"></div>
+  </section>
 </main>
+
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
 <script type="module" src="planner.js"></script>
 </body>
 </html>

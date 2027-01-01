@@ -7,40 +7,34 @@
 <title>Alojamientos para el viaje</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="planner.css">
 <style>
-:root{--bg:#f3f6f5;--card:#fff;--ink:#152a30;--soft:#55696e;--line:#d5dfde;--lake:#0b6e86;--on:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#0e191c;--card:#152529;--ink:#e4eeec;--soft:#9db2b5;--line:#29403f;--lake:#5cc3da;--on:#0e191c}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Source Sans 3",system-ui,sans-serif}
-header,main{max-width:1100px;margin:0 auto;padding:0 14px}
-h1{font:800 clamp(24px,5vw,36px)/1.15 "Bricolage Grotesque",system-ui,sans-serif;margin:20px 0 4px}
-.soft{color:var(--soft);font-size:14px}
-.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
-.filters label{display:block;font-weight:600;font-size:14px}
-.filters select,.filters input[type=number],.filters input[type=search],.filters input[type=range]{width:100%;font:inherit;margin-top:4px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px}
-.filters input[type=range]{padding:0;accent-color:var(--lake)}
-.check{display:flex!important;gap:8px;align-items:center;font-weight:400!important}
-fieldset{border:0;padding:0;margin:0}
-legend{font-weight:600;font-size:14px}
-button{font:inherit;cursor:pointer;border:1px solid var(--lake);color:var(--lake);background:none;border-radius:16px;padding:4px 12px}
-#map{height:min(55vh,480px);border-radius:10px;border:1px solid var(--line);z-index:0}
-#count{font-weight:600;margin:12px 0 0}
-ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
-li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
-li b{display:block;font:600 17px "Bricolage Grotesque",system-ui,sans-serif}
-.links{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
-.links a,.links button{border:1px solid var(--line);border-radius:16px;padding:3px 11px;text-decoration:none;color:var(--lake);font-size:14px}
+main{padding-top:104px}
+h1{font-size:clamp(30px,5vw,48px);font-weight:800}
+.panelbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:22px;margin:20px 0}
+.panelbox label{display:block;font-weight:600;font-size:15px;margin-bottom:10px}
+.panelbox input:not([type=checkbox]),.panelbox select{margin-top:4px}
+.check{display:flex!important;gap:10px;align-items:center;font-weight:400!important}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font:600 18px var(--display);margin-bottom:8px;padding:0}
+#map{height:min(60vh,540px);border-radius:22px;box-shadow:var(--shadow);z-index:0}
+#count{font:600 22px var(--display);margin:22px 0 0}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px;margin-top:14px}
+#list li{display:flex;flex-direction:column;gap:4px;background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:18px}
+#list li>b{font:600 19px/1.2 var(--display)}
+#list .links{gap:8px;margin:auto 0 0;padding-top:12px}
+#list .links a,#list .links button{border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:15px;font-weight:600;text-decoration:none;color:var(--ink);background:none}
+#list .links [data-save]{background:var(--deep);border-color:var(--deep);color:#fff}
+#list .links [data-save][aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#12282f}
 .leaflet-popup-content a{margin-right:8px}
 </style>
 </head>
 <body>
-<header>
-<p><a href="index.html" style="color:var(--lake)">← Volver al viaje</a></p>
-<h1>Alojamientos para el viaje</h1>
-<p class="soft" id="source"></p>
-</header>
+<div class="topbar"><nav><a class="logo" href="index.html">Viajes con amigos</a><a class="navlink" href="index.html#destinos">Destinos</a><span class="spacer"></span><a class="btn dark" href="index.html#alojamiento">Volver al viaje</a></nav></div>
 <main>
-<div class="filters">
+<h1>Dónde dormimos</h1>
+<p class="soft" id="source"></p>
+<div class="panelbox">
   <div><label>Ciudad<select id="city"></select></label><label>Barrio<select id="hood"></select></label><label>Buscar por nombre<input type="search" id="q"></label></div>
   <div>
     <label>Radio desde el punto: <span id="radiusOut"></span><input type="range" id="radius" min="0" max="80" value="0" step="1"></label>
@@ -143,13 +137,13 @@ function render() {
     .bindPopup(`<b>${esc(p.name)}</b><br>${facts(p)}<br>${contactLinks(p)}`).addTo(pins));
   $('count').textContent = `${found.length} alojamientos`;
   $('note').textContent = missing ? `${missing} quedaron afuera porque no sabemos su capacidad, dormitorios o baños. Marcá "Incluir los que no tienen el dato" para verlos y preguntarles.` : '';
-  $('list').innerHTML = found.map((p, i) => `<li><b>${esc(p.name)}</b><span class="soft">${facts(p)}${p.lat != null ? ` · a ${km(distance(p))} del punto` : `${p.center_m != null ? ` · a ${km(p.center_m)} de la playa` : ''} · sin ubicación en el mapa`}</span><div class="links">${contactLinks(p)}${p.portal ? `<span class="soft">Se reserva por ${esc(p.portal)}</span>` : ''}${p.maps ? `<button type="button" data-save="${i}">${saved.has(p.maps) ? 'Quitar del viaje' : 'Agregar al viaje'}</button>` : ''}${p.lat != null ? `<button type="button" data-i="${i}">Ver en el mapa</button>` : ''}</div></li>`).join('');
+  $('list').innerHTML = found.map((p, i) => `<li><b>${esc(p.name)}</b><span class="soft">${facts(p)}${p.lat != null ? ` · a ${km(distance(p))} del punto` : `${p.center_m != null ? ` · a ${km(p.center_m)} de la playa` : ''} · sin ubicación en el mapa`}</span><div class="links">${contactLinks(p)}${p.portal ? `<span class="soft">Se reserva por ${esc(p.portal)}</span>` : ''}${p.maps ? `<button type="button" data-save="${i}" aria-pressed="${saved.has(p.maps)}">${saved.has(p.maps) ? 'Quitar del viaje' : 'Agregar al viaje'}</button>` : ''}${p.lat != null ? `<button type="button" data-i="${i}">Ver en el mapa</button>` : ''}</div></li>`).join('');
 }
 
 async function loadCity() {
   const city = cities.find(c => c.id === $('city').value);
   places = await (await fetch(city.file)).json();
-  $('source').textContent = `${city.name}. Datos de ${city.source}, al ${city.updated}.`;
+  $('source').textContent = `${city.name}. Datos de ${city.source}, al ${city.updated}.${trip()[1] ? ` Lo que agregues va a "${trip()[1].name}".` : ''}`;
   const hoods = [...new Set(places.map(p => p.neighborhood).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
   $('hood').innerHTML = '<option value="">Todos</option>' + hoods.map(h => `<option>${esc(h)}</option>`).join('');
   const points = places.filter(p => p.lat != null).map(p => [p.lat, p.lon]);
@@ -169,7 +163,7 @@ async function loadCity() {
   if (+params.get('people') > 0) { $('people').value = +params.get('people'); $('unknown').checked = true; }
   await loadCity();
   $('city').onchange = loadCity;
-  document.querySelector('.filters').addEventListener('input', e => { if (e.target.id !== 'city') render(); });
+  document.querySelector('.panelbox').addEventListener('input', e => { if (e.target.id !== 'city') render(); });
   map.on('click', e => setCenter(e.latlng));
   $('geo').onclick = () => navigator.geolocation?.getCurrentPosition(
     p => { setCenter([p.coords.latitude, p.coords.longitude]); map.panTo(center); },

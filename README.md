@@ -4,7 +4,7 @@ Una "agencia de viajes" para juntadas: el grupo elige qué tipo de viaje quiere,
 
 | Parte | Qué hace |
 |---|---|
-| `web/index.html` | Planificador: amigos (confirmado, posible, no va), gustos, destinos sugeridos, presupuesto, itinerario, mochila, promos, link para compartir y PDF |
+| `web/index.html` | Planificador: búsqueda de destino, fechas y grupo; secciones de vuelo, alojamiento, transporte, actividades, presupuesto, itinerario, clima, mochila y promos; seguimiento de quién sacó vuelo; link para compartir y PDF |
 | `web/alojamientos.html` | Mapa con filtros; "Agregar al viaje" lo suma al planificador |
 | `web/data/` | Destinos, promos y alojamientos por ciudad |
 | `src/scraper/`, `streamlit/`, `aws/` | Buscador de alojamientos con Google Places API (CLI, app Streamlit y bot de Telegram) |
@@ -15,7 +15,9 @@ En producción: https://viajes-con-amigos.vercel.app. Vercel publica la carpeta 
 
 Es estática, sin build. Para probarla: `python -m http.server -d web`. Pruebas: `node --test tests/logic.test.mjs` (Node 22 o superior).
 
-Los viajes se guardan en el navegador de cada uno. El link para compartir lleva el viaje completo adentro (nombres incluidos) y no pasa por ningún servidor.
+Los viajes se guardan en el navegador de cada uno. El link para compartir lleva el viaje completo adentro (nombres incluidos) y no pasa por ningún servidor. Lo que sí se consulta afuera: el destino escrito y las fechas (Open-Meteo), la foto del destino (Wikipedia) y las cotizaciones (DolarApi).
+
+Las fotos de los destinos son de Wikimedia Commons, con autor y licencia en `web/data/destinos.json` y a la vista en la portada.
 
 **Sumar una ciudad al mapa** (necesita `GOOGLE_PLACES_API_KEY`):
 

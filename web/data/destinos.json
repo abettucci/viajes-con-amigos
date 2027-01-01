@@ -26,7 +26,8 @@
     "name": "Vuelos y equipaje",
     "min": 240000,
     "max": 350000,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "vuelo"
    },
    {
     "id": "auto",
@@ -34,7 +35,8 @@
     "min": 580000,
     "max": 810000,
     "unit": "auto",
-    "per": "dia"
+    "per": "dia",
+    "cat": "transporte"
    },
    {
     "id": "nafta",
@@ -42,7 +44,8 @@
     "min": 120000,
     "max": 180000,
     "unit": "auto",
-    "per": "dia"
+    "per": "dia",
+    "cat": "transporte"
    },
    {
     "id": "alojamiento",
@@ -50,14 +53,16 @@
     "min": 690000,
     "max": 1140000,
     "unit": "par",
-    "per": "noche"
+    "per": "noche",
+    "cat": "alojamiento"
    },
    {
     "id": "excursiones",
     "name": "Excursiones y parque",
     "min": 362500,
     "max": 397500,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "actividades"
    },
    {
     "id": "comida",
@@ -65,7 +70,8 @@
     "min": 210000,
     "max": 420000,
     "unit": "persona",
-    "per": "dia"
+    "per": "dia",
+    "cat": "comida"
    }
   ],
   "days": [
@@ -101,6 +107,50 @@
     "Entradas al parque",
     "https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/tarifas"
    ]
+  ],
+  "search": "Bariloche",
+  "fly": "Bariloche",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cerro_tronador_desde_lago_mascardi_01b.jpg/500px-Cerro_tronador_desde_lago_mascardi_01b.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cerro_tronador_desde_lago_mascardi_01b.jpg/960px-Cerro_tronador_desde_lago_mascardi_01b.jpg",
+   "credit": "Wernerluis, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cerro_tronador_desde_lago_mascardi_01b.jpg"
+  },
+  "activities": [
+   {
+    "name": "Lancha al Bosque de Arrayanes",
+    "tag": "lagos",
+    "price": "$60.000 a 75.000",
+    "url": "https://www.angosturalacustre.com/product-page/bosque-de-arrayanes"
+   },
+   {
+    "name": "Puerto Blest y Cascada de los Cántaros",
+    "tag": "lagos",
+    "price": "$140.000 a 158.000",
+    "url": "https://www.navegacionbariloche.com/"
+   },
+   {
+    "name": "Travesía en kayak",
+    "tag": "aventura",
+    "price": "Desde $110.000",
+    "url": "https://raftingriomanso.com/"
+   },
+   {
+    "name": "Cascada Inacayal",
+    "tag": "trekking",
+    "price": ""
+   },
+   {
+    "name": "Playa en Lago Espejo",
+    "tag": "playa",
+    "price": ""
+   },
+   {
+    "name": "Aerosilla Cerro Campanario",
+    "tag": "relax",
+    "price": "$30.000",
+    "url": "https://bariloche.org/tarifas-excursiones-bariloche/"
+   }
   ]
  },
  {
@@ -129,7 +179,8 @@
     "name": "Vuelos y equipaje",
     "min": 240000,
     "max": 350000,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "vuelo"
    },
    {
     "id": "auto",
@@ -137,7 +188,8 @@
     "min": 580000,
     "max": 810000,
     "unit": "auto",
-    "per": "dia"
+    "per": "dia",
+    "cat": "transporte"
    },
    {
     "id": "nafta",
@@ -145,7 +197,8 @@
     "min": 100000,
     "max": 150000,
     "unit": "auto",
-    "per": "dia"
+    "per": "dia",
+    "cat": "transporte"
    },
    {
     "id": "alojamiento",
@@ -153,21 +206,24 @@
     "min": 410000,
     "max": 660000,
     "unit": "par",
-    "per": "noche"
+    "per": "noche",
+    "cat": "alojamiento"
    },
    {
     "id": "refugio",
     "name": "Refugio Frey, media pensión",
     "min": 152000,
     "max": 152000,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "alojamiento"
    },
    {
     "id": "excursiones",
     "name": "Rafting, aerosilla y parque",
     "min": 232500,
     "max": 307500,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "actividades"
    },
    {
     "id": "comida",
@@ -175,14 +231,16 @@
     "min": 175000,
     "max": 350000,
     "unit": "persona",
-    "per": "dia"
+    "per": "dia",
+    "cat": "comida"
    },
    {
     "id": "equipo",
     "name": "Alquiler de equipo",
     "min": 50000,
     "max": 100000,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "actividades"
    }
   ],
   "days": [
@@ -219,6 +277,52 @@
     "Precios de refugios",
     "https://www.argentinatrekking.com.ar/en/refugios/bariloche"
    ]
+  ],
+  "search": "Bariloche",
+  "fly": "Bariloche",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Refugio_Frey_Catedral.jpg/500px-Refugio_Frey_Catedral.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Refugio_Frey_Catedral.jpg/1920px-Refugio_Frey_Catedral.jpg",
+   "credit": "Justraveling.com, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Refugio_Frey_Catedral.jpg"
+  },
+  "activities": [
+   {
+    "name": "Noche en el Refugio Frey",
+    "tag": "trekking",
+    "price": "$152.000 media pensión",
+    "url": "https://refugiofreybariloche.com"
+   },
+   {
+    "name": "Rafting a la frontera",
+    "tag": "aventura",
+    "price": "$150.000 a 224.000",
+    "url": "https://adventurecenter.com.ar/en/"
+   },
+   {
+    "name": "Canopy",
+    "tag": "aventura",
+    "price": "Desde $110.000",
+    "url": "https://adventurecenter.com.ar/en/"
+   },
+   {
+    "name": "Cabalgata",
+    "tag": "aventura",
+    "price": "Desde $110.000",
+    "url": "https://patagoniabooking.com/"
+   },
+   {
+    "name": "Cerro Tronador y Ventisquero Negro",
+    "tag": "montaña",
+    "price": "$72.000 a 100.000 en excursión",
+    "url": "https://bariloche.tours/tours/cerro-tronador/"
+   },
+   {
+    "name": "Aerosilla Cerro Campanario",
+    "tag": "relax",
+    "price": "$30.000",
+    "url": "https://bariloche.org/tarifas-excursiones-bariloche/"
+   }
   ]
  },
  {
@@ -251,7 +355,8 @@
     "name": "Vuelos a San Pablo",
     "min": 500000,
     "max": 600000,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "vuelo"
    },
    {
     "id": "auto",
@@ -260,7 +365,8 @@
     "max": 1200,
     "unit": "auto",
     "per": "dia",
-    "cur": "BRL"
+    "cur": "BRL",
+    "cat": "transporte"
    },
    {
     "id": "nafta",
@@ -268,7 +374,8 @@
     "min": 300,
     "max": 450,
     "unit": "auto",
-    "cur": "BRL"
+    "cur": "BRL",
+    "cat": "transporte"
    },
    {
     "id": "alojamiento",
@@ -277,7 +384,8 @@
     "max": 3300,
     "unit": "par",
     "per": "noche",
-    "cur": "BRL"
+    "cur": "BRL",
+    "cat": "alojamiento"
    },
    {
     "id": "surf",
@@ -285,7 +393,8 @@
     "min": 550,
     "max": 795,
     "unit": "persona",
-    "cur": "BRL"
+    "cur": "BRL",
+    "cat": "actividades"
    },
    {
     "id": "comida",
@@ -294,7 +403,8 @@
     "max": 1575,
     "unit": "persona",
     "per": "dia",
-    "cur": "BRL"
+    "cur": "BRL",
+    "cat": "comida"
    },
    {
     "id": "excursiones",
@@ -302,14 +412,16 @@
     "min": 150,
     "max": 300,
     "unit": "persona",
-    "cur": "BRL"
+    "cur": "BRL",
+    "cat": "actividades"
    },
    {
     "id": "seguro",
     "name": "Seguro de viaje",
     "min": 30000,
     "max": 60000,
-    "unit": "persona"
+    "unit": "persona",
+    "cat": "otros"
    }
   ],
   "days": [
@@ -341,6 +453,43 @@
     "Bus desde Guarulhos",
     "https://www.clickbus.com.br/onibus/guarulhos-aeroporto-sp/ubatuba-sp"
    ]
+  ],
+  "search": "Itamambuca, Ubatuba",
+  "fly": "São Paulo",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/20230725_084402.jpg/500px-20230725_084402.jpg",
+   "big": "https://upload.wikimedia.org/wikipedia/commons/6/6b/20230725_084402.jpg",
+   "credit": "Joalpe, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20230725_084402.jpg"
+  },
+  "activities": [
+   {
+    "name": "Clase de surf",
+    "tag": "surf",
+    "price": "R$139 a 159",
+    "url": "https://www.auladesurfubatuba.com.br/"
+   },
+   {
+    "name": "Alquiler de tabla por día",
+    "tag": "surf",
+    "price": "R$40 a 80",
+    "url": "https://tripmundao.com/ubatuba/surf-spots/"
+   },
+   {
+    "name": "Praia do Félix y cascada de Prumirim",
+    "tag": "playa",
+    "price": ""
+   },
+   {
+    "name": "Barco a Ilha Anchieta",
+    "tag": "aventura",
+    "price": ""
+   },
+   {
+    "name": "Día en Paraty",
+    "tag": "cultura",
+    "price": ""
+   }
   ]
  },
  {
@@ -367,7 +516,16 @@
   "updated": "20/12/2026",
   "costs": [],
   "days": [],
-  "links": []
+  "links": [],
+  "search": "Chapadmalal",
+  "fly": "Mar del Plata",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chapadmalal.JPG/500px-Chapadmalal.JPG",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chapadmalal.JPG/1280px-Chapadmalal.JPG",
+   "credit": "CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Chapadmalal.JPG"
+  },
+  "activities": []
  },
  {
   "id": "florianopolis",
@@ -398,11 +556,21 @@
     "min": 237,
     "max": 276,
     "unit": "persona",
-    "cur": "USD"
+    "cur": "USD",
+    "cat": "vuelo"
    }
   ],
   "days": [],
-  "links": []
+  "links": [],
+  "search": "Florianópolis",
+  "fly": "Florianópolis",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Praia_do_Rosa%2C_Imbutuba%2C_mar%C3%A7o_de_2023_%285%29.jpg/500px-Praia_do_Rosa%2C_Imbutuba%2C_mar%C3%A7o_de_2023_%285%29.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Praia_do_Rosa%2C_Imbutuba%2C_mar%C3%A7o_de_2023_%285%29.jpg/1920px-Praia_do_Rosa%2C_Imbutuba%2C_mar%C3%A7o_de_2023_%285%29.jpg",
+   "credit": "Fronteira, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Praia_do_Rosa,_Imbutuba,_mar%C3%A7o_de_2023_(5).jpg"
+  },
+  "activities": []
  },
  {
   "id": "rio",
@@ -432,11 +600,21 @@
     "min": 331,
     "max": 392,
     "unit": "persona",
-    "cur": "USD"
+    "cur": "USD",
+    "cat": "vuelo"
    }
   ],
   "days": [],
-  "links": []
+  "links": [],
+  "search": "Rio de Janeiro",
+  "fly": "Rio de Janeiro",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/500px-Cidade_Maravilhosa.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/1920px-Cidade_Maravilhosa.jpg",
+   "credit": "Rafael Rabello de Barros, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg"
+  },
+  "activities": []
  },
  {
   "id": "porto-de-galinhas",
@@ -469,11 +647,21 @@
     "min": 407,
     "max": 511,
     "unit": "persona",
-    "cur": "USD"
+    "cur": "USD",
+    "cat": "vuelo"
    }
   ],
   "days": [],
-  "links": []
+  "links": [],
+  "search": "Porto de Galinhas",
+  "fly": "Recife",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Porto_de_Galinhas-003.jpg/500px-Porto_de_Galinhas-003.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Porto_de_Galinhas-003.jpg/1920px-Porto_de_Galinhas-003.jpg",
+   "credit": "Cleferson Comarela, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Porto_de_Galinhas-003.jpg"
+  },
+  "activities": []
  },
  {
   "id": "pipa",
@@ -508,11 +696,21 @@
     "min": 450,
     "max": 558,
     "unit": "persona",
-    "cur": "USD"
+    "cur": "USD",
+    "cat": "vuelo"
    }
   ],
   "days": [],
-  "links": []
+  "links": [],
+  "search": "Praia da Pipa",
+  "fly": "Natal, Brasil",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg/500px-Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg/1920px-Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg",
+   "credit": "Lu Brito, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Praia_da_Pipa_-_Rio_Grande_do_Norte.jpg"
+  },
+  "activities": []
  },
  {
   "id": "maceio",
@@ -545,10 +743,20 @@
     "min": 488,
     "max": 559,
     "unit": "persona",
-    "cur": "USD"
+    "cur": "USD",
+    "cat": "vuelo"
    }
   ],
   "days": [],
-  "links": []
+  "links": [],
+  "search": "Maceió",
+  "fly": "Maceió",
+  "photo": {
+   "small": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3%2C_Brazil_%28edited%29.jpg/500px-Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3%2C_Brazil_%28edited%29.jpg",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3%2C_Brazil_%28edited%29.jpg/1920px-Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3%2C_Brazil_%28edited%29.jpg",
+   "credit": "André Lage Freitas, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3,_Brazil_(edited).jpg"
+  },
+  "activities": []
  }
 ]
