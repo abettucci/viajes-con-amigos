@@ -7,6 +7,9 @@ La pregunta que tiene que responder: "¿Y si nos vamos a Brasil en 2027? ¿Cuán
 - `web/`: mapa con filtros (ciudad, barrio, radio, distancia al mar, no negociables). Primera ciudad: Chapadmalal.
 - Referencia de formato: la guía "Bariloche y La Angostura 2027" (dos planes, itinerario, presupuesto, reservas, cuotas, mochila).
 
+- `web/index.html`: planificador sin servidor. Cubre grupo (1), presupuesto con rango y fuente (3), link y PDF (4), onda del viaje (6), preparativos (7) y promos con vencimiento (8). Itamambuca ya está en el mapa, casi toda sin coordenadas.
+- Falta: login y viaje compartido en vivo (etapa 2), Villa La Angostura en el mapa (necesita API key), restaurantes y bodegas, filtro por edad, precios de Chapadmalal y del resto de Brasil.
+
 ## Funciones pedidas
 1. **Grupo:** lista grande de amigos; en cada viaje, cada uno es *confirmado*, *posible* o *no va*. La cantidad define qué capacidad de alojamiento buscar y recalcula el costo total y por persona (con y sin los posibles).
 2. **No negociables:** baños, dormitorios, cercanía a la playa y otros, como filtros obligatorios. "Sin dato" se muestra aparte, nunca se inventa.

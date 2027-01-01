@@ -6,6 +6,7 @@ Uso: python scripts/csv_to_web.py resultados.csv villa-la-angostura "Villa La An
 import csv
 import datetime
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -25,8 +26,8 @@ def to_place(row):
         "rating": number(row.get("rating")),
         "reviews": number(row.get("reviews_count"), int),
         "phone": phone,
-        # Solo celulares argentinos en formato internacional; no verifica que usen WhatsApp.
-        "whatsapp": f"https://wa.me/{phone[1:]}" if phone and phone.startswith("+549") else None,
+        # Solo celulares de Argentina (+549) y Brasil (+55, área y 9); no verifica que usen WhatsApp.
+        "whatsapp": f"https://wa.me/{phone[1:]}" if phone and re.match(r"\+549|\+55\d{2}9\d{8}$", phone) else None,
         "links": [row["website"]] if row.get("website") else [],
         "portal": None,
         "maps": row.get("google_maps_url") or None,

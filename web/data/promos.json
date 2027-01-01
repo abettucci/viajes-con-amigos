@@ -1,0 +1,40 @@
+{
+ "updated": "19/12/2026",
+ "promos": [
+  {
+   "who": "Despegar con Brubank",
+   "what": "12 cuotas sin interés: vuelos nacionales, paquetes y hoteles",
+   "until": "2027-01-31",
+   "country": "AR",
+   "url": "https://www.despegar.com.ar/informacion/cuotas"
+  },
+  {
+   "who": "Despegar con CencoPay",
+   "what": "12 cuotas sin interés (18 con Black): vuelos nacionales y paquetes",
+   "until": "2027-02-28",
+   "country": "AR",
+   "url": "https://www.despegar.com.ar/informacion/cuotas"
+  },
+  {
+   "who": "Despegar con Comafi Único",
+   "what": "12 cuotas sin interés: vuelos nacionales, paquetes, hoteles y actividades",
+   "until": "2027-03-31",
+   "country": "AR",
+   "url": "https://www.despegar.com.ar/informacion/cuotas"
+  },
+  {
+   "who": "Turismocity: paquetes a Bariloche",
+   "what": "9 a 18 cuotas según la oferta",
+   "until": null,
+   "country": "AR",
+   "url": "https://www.turismocity.com.ar/paquetes-turisticos-a-BRC-San_Carlos_de_Bariloche_Argentina"
+  },
+  {
+   "who": "El Chico de las Millas",
+   "what": "Ofertas de vuelos, millas, bancos y billeteras",
+   "until": null,
+   "country": null,
+   "url": "https://elchicodelasmillas.com.ar/"
+  }
+ ]
+}
